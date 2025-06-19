@@ -1,15 +1,15 @@
-# The Header
+## The Header
 Like other users, you have a button in the top right corner that opens a drop-down to your profile or to your submitted ideas, but an admin has two additional buttons there, namely "All ideas" and "All users"
 
 Those will allow you to view all the ideas and sort them by their status or view all of the registered users.
 
 ![wewef](https://github.com/user-attachments/assets/80d8d668-ae36-4566-afb1-cff459fd24d9)
 
-# All Ideas page
+## All Ideas page
 
 ![filtrt](https://github.com/user-attachments/assets/c76c6a2b-1c35-4c60-a1b3-9800ec0e2890)
 ![Screenshot 2025-06-19 125712](https://github.com/user-attachments/assets/51369a20-ac46-49ee-abcd-9c022b59a54b)
 
 Here you will be able to view all the ideas and sort them by their current status. To change the status of the idea or to view and moderate comments, you'll have to click on a specific idea to go onto its own page.
 
-# Idea page
+## Idea page
