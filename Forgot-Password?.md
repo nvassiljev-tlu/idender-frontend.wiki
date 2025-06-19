@@ -10,6 +10,7 @@ Once you've done that, you will be taken to the following page:
 
 You will be prompted to enter your account email, and if it is correct you will be sent a password reset link to your email to reset your password.
 * Once you find and click the password reset link you will find yourself on this page:
+
 ![forgorture](https://github.com/user-attachments/assets/0e7cff4e-c9d5-4201-ac48-08e672b035ae)
 
 Once you've entered your new password twice, your account details will be updated with the new password.
