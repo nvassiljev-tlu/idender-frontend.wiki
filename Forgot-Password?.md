@@ -1,6 +1,6 @@
 # Forgot Password?
 
-If you're having an issue with your password or you've forgotten it you may reset it by clicking "Forgot password?" on the login page.
+If you're having an issue with your password or you have forgotten it you may reset it by clicking "Forgot password?" on the login page.
 
 ![Capture](https://github.com/user-attachments/assets/fa021ef7-ccab-44f8-baf5-10f8a8633b82)
 
