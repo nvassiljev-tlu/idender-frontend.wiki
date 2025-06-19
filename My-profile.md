@@ -7,4 +7,5 @@ You can also change your preferred language, to change the language of the websi
 Once you've chosen your preferred language, to save and load your changes, you must click the "Update" button to change your preferred language.
 
 If it's successful, you will see a green confirmation notification pop up and your preferred language will be immediately updated.
+
 ![successsss](https://github.com/user-attachments/assets/274f88b7-88fa-451f-9b19-e0d4e3c928f3)
