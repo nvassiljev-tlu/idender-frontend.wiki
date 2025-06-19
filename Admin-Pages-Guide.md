@@ -16,3 +16,11 @@ If an idea is pending approval/moderation you can click approve or decline to ap
 Here you will be able to view all the ideas and sort them by their current status. To change the status of the idea or to view and moderate comments, you'll have to click on a specific idea to go onto its own page.
 
 ## Idea page
+
+![ideapageadmin](https://github.com/user-attachments/assets/08abd0b0-66d2-4c67-a216-a7baabadb471)
+
+Here you can see all the comments, deleted or not and you will also be able to see the current votes, which normally are obscured.
+
+As an admin on this page, you can:
+- Delete comments left on posts
+
