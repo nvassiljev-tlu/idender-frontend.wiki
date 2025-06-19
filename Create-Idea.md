@@ -13,4 +13,5 @@ You may also choose to submit your idea anonymously.
 Doing so will not show your name by the idea as it usually will, but administrators will still see you as the author of the post.
 
 ![anoynmoosf](https://github.com/user-attachments/assets/470aa8aa-a859-4e88-9246-12f784b76a76)
+
 (This picture shows the checkbox active, which means the post would be posted "anonymously")
