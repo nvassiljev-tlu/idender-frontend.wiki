@@ -26,4 +26,4 @@ Once You've got an account, you may log in with your account on the Login page.
 
 ![Capture](https://github.com/user-attachments/assets/54011cb4-6591-4d72-b1bb-5638b9972942)
 
-If you've a verified account, you 
+If you've a verified account, you may proceed with your login credentials and log in.
