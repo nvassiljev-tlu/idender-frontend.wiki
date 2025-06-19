@@ -15,5 +15,7 @@ On the top of the page, you will find the header, which will follow you to the o
 
 ## Buttons
 
+![create](https://github.com/user-attachments/assets/3ec83bcb-6c2b-4878-81d4-622f606cd364)
+
 At the bottom of the page you will find two buttons: "Create idea" and "Voting"
 The former, will take you to the idea creation page and the latter, to the voting page, where you can vote on published ideas.
