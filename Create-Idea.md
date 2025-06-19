@@ -7,6 +7,7 @@ An idea needs:
 - A title
 - A description
 - Optionally a few tags for your idea, such that people could find it easier (The number of tags is not limited, but choose only the relevant ones)
+
 On clicking the tag categories box, a drop-down menu will open, where you can look for the tags your idea might need.
 
 You may also choose to submit your idea anonymously.
