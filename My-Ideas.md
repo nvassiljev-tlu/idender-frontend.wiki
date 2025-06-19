@@ -9,6 +9,7 @@ You can see your Idea's title, description and current status.
 
 **Important!** If you'd like for other to also be able to leave comments on your ideas, you will need to click on the idea to go onto the page and share the page's link with others, so that they might also participate in the discussion.
 
+You'll find the link on your device's address bar, usually in the top of your screen.
 (e.g https://idender-staging.services.nvassiljev.com/et/a/ideas/35)
 
 ![myideapageefefe](https://github.com/user-attachments/assets/7792ad50-7e03-459f-ad04-b0a0d8d4b07a)
