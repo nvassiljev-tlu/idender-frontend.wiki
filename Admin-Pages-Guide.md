@@ -41,6 +41,8 @@ Transferring admin role should be done with all the involved parties' and admins
 
 ## An User's specific page
 
+![userpadmnirr](https://github.com/user-attachments/assets/fb8c59e9-8c5c-4d75-b3ed-d88d835edb55)
+
 On this page, you will be able to see their info, user id in the address bar, email, status and full name. 
 There's also a button to the right to display all of the user's scopes, where you can view and change them.
 
