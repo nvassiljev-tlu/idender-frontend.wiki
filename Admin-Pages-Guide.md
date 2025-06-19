@@ -20,7 +20,9 @@ Here you will be able to view all the ideas and sort them by their current statu
 ![ideapageadmin](https://github.com/user-attachments/assets/08abd0b0-66d2-4c67-a216-a7baabadb471)
 
 Here you can see all the comments, deleted or not and you will also be able to see the current votes, which normally are obscured.
+Additionally, you can also see the author of the post, even if they've chosen to remain anonymous for most users. **Note:** You will be able to see the author of the idea once you're on its page, if you're viewing such an idea on the All Ideas page, you'll see "Submitted by Anonymous".
 
 As an admin on this page, you can:
 - Delete comments left on posts
 - Change the idea's status by clicking on the drop-down menu under "Change Status". You can only change an idea's status to the next logical step, e.g. Voting -> Pending School Administration Decision -> Approved/Declined (by the school board). **Note:** Changing the status to declined here would mean that the idea has been rejected by the school board, not that it has been moderated/deleted.
+
