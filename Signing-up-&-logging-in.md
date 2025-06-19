@@ -16,7 +16,7 @@ You will need to enter:
 * Your first name 
 * Your last name
 * And the password to be used for your account (8-64 characters)
-**(WARNING: You will not be able to change these later)**
+**(WARNING: You will not be able to change these later, except for the password)**
 
 ## OTP
 ### After you've entered your account details, you will be asked to enter a one-time-password sent to your email to verify your account.
