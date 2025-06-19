@@ -7,6 +7,8 @@ You can see your Idea's title, description and current status.
 
 Clicking on any particular idea will take you to its page where you can see it in detail and any comments it may have.
 
-**Important!** If you'd like for other to also be able to leave comments on your ideas, you will need to go onto the page and share the link with others, so that they might also participate in the discussion.
+**Important!** If you'd like for other to also be able to leave comments on your ideas, you will need to click on the idea to go onto the page and share the link with others, so that they might also participate in the discussion.
 
 (e.g https://idender-staging.services.nvassiljev.com/et/a/ideas/35)
+
+![myideapageefefe](https://github.com/user-attachments/assets/7792ad50-7e03-459f-ad04-b0a0d8d4b07a)
