@@ -8,6 +8,8 @@ Those will allow you to view all the ideas and sort them by their status or view
 ## All Ideas page
 
 ![filtrt](https://github.com/user-attachments/assets/c76c6a2b-1c35-4c60-a1b3-9800ec0e2890)
+If an idea is pending approval/moderation you can click approve or decline to approve or reject the idea for voting.
+
 ![Screenshot 2025-06-19 125712](https://github.com/user-attachments/assets/51369a20-ac46-49ee-abcd-9c022b59a54b)
 
 Here you will be able to view all the ideas and sort them by their current status. To change the status of the idea or to view and moderate comments, you'll have to click on a specific idea to go onto its own page.
