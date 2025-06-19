@@ -17,6 +17,7 @@ You will need to enter:
 * Your last name
 * And the password to be used for your account (8-64 characters)
 
+## OTP
 ### After you've entered your account details, you will be asked to enter a one-time-password sent to your email to verify your account.
 ![Ca1221pture](https://github.com/user-attachments/assets/e30efe0c-fbd8-40c3-a91e-fbf9b69554f3)
 
