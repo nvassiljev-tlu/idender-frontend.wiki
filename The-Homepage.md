@@ -12,3 +12,8 @@ On the top of the page, you will find the header, which will follow you to the o
 - On the right is the profile icon, clicking on it reveals a drop-down menu, where clicking on "My Profile" can take you to your profile, where you can change your account settings or to "My ideas" to view your published ideas:
 
 ![dropdown](https://github.com/user-attachments/assets/02cb5b35-f381-436e-a309-3e1c151296a1)
+
+## Buttons
+
+At the bottom of the page you will find two buttons: "Create idea" and "Voting"
+The former, will take you to the idea creation page and the latter, to the voting page, where you can vote on published ideas.
