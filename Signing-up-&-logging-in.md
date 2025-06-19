@@ -11,11 +11,12 @@ Once you're on the Signup page, you will be prompted to enter some information r
 
 ![Captu1re](https://github.com/user-attachments/assets/f99b36a4-50a0-4173-b0dd-ce3c30bb4dc1)
 
-You will need to enter (WARNING: You will not be able to change these later):
+You will need to enter:
 * Your school email (ending in tpl.edu.ee!)
 * Your first name 
 * Your last name
 * And the password to be used for your account (8-64 characters)
+**(WARNING: You will not be able to change these later)**
 
 ## OTP
 ### After you've entered your account details, you will be asked to enter a one-time-password sent to your email to verify your account.
