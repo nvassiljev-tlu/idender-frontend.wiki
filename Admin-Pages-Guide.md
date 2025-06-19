@@ -23,4 +23,4 @@ Here you can see all the comments, deleted or not and you will also be able to s
 
 As an admin on this page, you can:
 - Delete comments left on posts
-- Change the idea's status by clicking on the drop-down menu under "Change Status". You can only change an idea's status to the next logical step, e.g. Voting -> Pending School Administration Decision -> Approved/Declined
+- Change the idea's status by clicking on the drop-down menu under "Change Status". You can only change an idea's status to the next logical step, e.g. Voting -> Pending School Administration Decision -> Approved/Declined (by the school board). **Note:** Changing the status to declined here would mean that the idea has been rejected by the school board, not that it has been moderated/deleted.
