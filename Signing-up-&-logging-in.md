@@ -16,10 +16,14 @@ You will need to enter:
 * And the password to be used for your account (8-64 characters)
 
 ### After you've entered your account details, you will be asked to enter a one-time-password sent to your email to verify your account.
+![Ca1221pture](https://github.com/user-attachments/assets/e30efe0c-fbd8-40c3-a91e-fbf9b69554f3)
 
 Once you've done that, you may click the "Sign Up button to finish the signup process and if it's successful, you may log in.
 
 # Logging in
 -------
 Once You've got an account, you may log in with your account on the Login page.
+
 ![Capture](https://github.com/user-attachments/assets/54011cb4-6591-4d72-b1bb-5638b9972942)
+
+If you've a verified account, you 
