@@ -1,4 +1,5 @@
 # My profile
 ![myprofile](https://github.com/user-attachments/assets/d435821c-4b4f-4359-878e-645996f84762)
 
-Here you can view your 
+Here you can view your full name and email address.
+You can also change your preferred language, to change the language of the website's UI, although submitted ideas will still be shown in the language they were written in. And any idea tags (e.g. Canteen, Events etc) will also not be translated.
