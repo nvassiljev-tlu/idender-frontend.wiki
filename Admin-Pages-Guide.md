@@ -36,3 +36,17 @@ To the right of an user, you can click on the three dots to view actions you can
 
 If you're not a superadmin, you will only be able to block and unblock users temporarily and grant admin status, but not remove it. 
 Transferring admin role should be done with all the involved parties' and admins' awareness.
+
+**If you click on a user's profile picture or initials (the round circle before their name), you will be taken to that user's specific page**
+
+## An User's specific page
+
+On this page, you will be able to see their info, user id in the address bar, email, status and full name. 
+There's also a button to the right to display all of the user's scopes, where you can view and change them.
+
+![scopes](https://github.com/user-attachments/assets/3263a4e6-5189-4e79-8380-9ce646464ac9)
+
+Below are also displayed the user's submitted ideas.
+
+From this page you are able to change, in addition to the user's scopes, the user's first and last name.
+
