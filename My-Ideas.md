@@ -13,4 +13,4 @@ Clicking on any particular idea will take you to its page where you can see it i
 
 ![myideapageefefe](https://github.com/user-attachments/assets/7792ad50-7e03-459f-ad04-b0a0d8d4b07a)
 
-Here you'll see others' and your comments and on the bottom will be a button to leave a comment.
+Here you'll see others' and your comments and on the bottom will be a button to leave a comment. (Enter your comment in the textbox and click the button next to it to submit it.)
