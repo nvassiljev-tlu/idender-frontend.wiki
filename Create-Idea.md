@@ -10,6 +10,6 @@ An idea needs:
 On clicking the tag categories box, a drop-down menu will open, where you can look for the tags your idea might need.
 
 You may also choose to submit your idea anonymously.
-Doing so will not show your name by the idea as it usually will, though administrators will still see you as the author of the post.
+Doing so will not show your name by the idea as it usually will, but administrators will still see you as the author of the post.
 
 ![anoynmoosf](https://github.com/user-attachments/assets/470aa8aa-a859-4e88-9246-12f784b76a76)
