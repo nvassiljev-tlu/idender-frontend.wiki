@@ -32,4 +32,7 @@ This is another admin-only page, where you'll see a list of all the users and th
 
 ![allusers](https://github.com/user-attachments/assets/a09c0ad6-a4e2-41fe-ae09-8e733c970159)
 
-To the right of an user, you can click on the three dots to view actions you can take, to either transfer admin status, remove it from someone (if you're a superadmin) or to block them from the webpage temporarily (This should be done in moderation).
+To the right of an user, you can click on the three dots to view actions you can take, to either transfer admin status, remove it from someone (if you're a superadmin), to block them from the webpage temporarily (This should be done in moderation) and unblock them.
+
+If you're not a superadmin, you will only be able to block and unblock users temporarily and grant admin status, but not remove it. 
+Transferring admin role should be done with all the involved parties' and admins' awareness.
