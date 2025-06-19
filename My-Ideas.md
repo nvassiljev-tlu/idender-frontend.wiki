@@ -8,4 +8,5 @@ You can see your Idea's title, description and current status.
 Clicking on any particular idea will take you to its page where you can see it in detail and any comments it may have.
 
 **Important!** If you'd like for other to also be able to leave comments on your ideas, you will need to go onto the page and share the link with others, so that they might also participate in the discussion.
+
 (e.g https://idender-staging.services.nvassiljev.com/et/a/ideas/35)
