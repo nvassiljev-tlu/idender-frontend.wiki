@@ -15,6 +15,8 @@ You will need to enter:
 * Your last name
 * And the password to be used for your account (8-64 characters)
 
+### After you've entered your account details, you will be asked to enter a one-time-password sent to your email to verify your account.
+
 Once you've done that, you may click the "Sign Up button to finish the signup process and if it's successful, you may log in.
 
 # Logging in
