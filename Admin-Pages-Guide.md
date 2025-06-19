@@ -26,3 +26,9 @@ As an admin on this page, you can:
 - Delete comments left on posts
 - Change the idea's status by clicking on the drop-down menu under "Change Status". You can only change an idea's status to the next logical step, e.g. Voting -> Pending School Administration Decision -> Approved/Declined (by the school board). **Note:** Changing the status to declined here would mean that the idea has been rejected by the school board, not that it has been moderated/deleted.
 
+## All Users page
+
+This is another admin-only page, where you'll see a list of all the users and their status (whether their account is currently blocked by moderation or not) and role (e.g. User or Admin)
+
+![allusers](https://github.com/user-attachments/assets/a09c0ad6-a4e2-41fe-ae09-8e733c970159)
+
